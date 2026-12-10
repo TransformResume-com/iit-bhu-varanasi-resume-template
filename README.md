@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-bhu-varanasi-resume-template?ref=github)
 
-![IIT (BHU) Varanasi Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25753-264c-74c5-98e1-81f1dc5bb945/1796765903323.webp)
+![IIT (BHU) Varanasi Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25753-264c-74c5-98e1-81f1dc5bb945/1796765903323.webp)
 
 [Download the sample PDF](iit-bhu-varanasi-resume-template.pdf)
 
